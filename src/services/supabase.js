@@ -1,7 +1,6 @@
-import { createClient } from '@supabase/supabase-js'
+import { createClient } from '@supabase/supabase-js';
 
-// Access Vite environment variables
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY
+const SUPABASE_URL = "https://ftjhnzndmkimbwlhlicr.supabase.co";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ0amhuem5kbWtpbWJ3bGhsaWNyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTg3MTYwMjksImV4cCI6MjA3NDI5MjAyOX0.-eU2THehAecMWs8jC_iCFhwlYvMI3jLmxSK3uj-hCsk"
 
-export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
+export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
